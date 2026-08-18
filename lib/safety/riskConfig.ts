@@ -1,0 +1,19 @@
+export const CRIME_DISTANCE_BANDS=[{max:25,weight:1},{max:50,weight:.8},{max:100,weight:.45},{max:150,weight:.2},{max:250,weight:.07}] as const;
+export const ACCIDENT_DISTANCE_BANDS=[{max:20,weight:1},{max:50,weight:.75},{max:100,weight:.4},{max:200,weight:.12}] as const;
+// SafeRoute calibration parameters; these are not government risk ratings.
+export const CRIME_SEVERITY_WEIGHTS={0:.25,1:.35,2:.55,3:.8,4:1} as const;
+export const UNKNOWN_DATE_WEIGHT=.45;
+export const MIN_ROUTE_LENGTH_KM=.25;
+export const SEGMENT_LENGTH_METERS=100;
+export const CRIME_DENSITY_REFERENCE=140;
+export const CRIME_HOTSPOT_REFERENCE=35;
+export const TRAFFIC_DENSITY_REFERENCE=32;
+export const TRAFFIC_HOTSPOT_REFERENCE=9;
+export const CRIME_DECAY=.55;
+export const TRAFFIC_DECAY=.5;
+export const DENSITY_WEIGHT=.7;
+export const HOTSPOT_WEIGHT=.3;
+export const FINAL_WEIGHTS={crime:.65,traffic:.35} as const;
+export const MAX_SAFEST_DURATION_RATIO=1.75;
+export const DUPLICATE_OVERLAP_THRESHOLD=.88;
+export const BALANCED_WEIGHTS={safety:.65,time:.35} as const;

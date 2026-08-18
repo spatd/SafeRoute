@@ -1,6 +1,12 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import "./twogis.css";
+import "./search-routing.css";
+import "./mobile-safety-layers.css";
+import "./route-comparison.css";
+import "./final-pass.css";
+import "./neighborhood.css";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
